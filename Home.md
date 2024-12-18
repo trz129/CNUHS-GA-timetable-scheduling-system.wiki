@@ -28,7 +28,7 @@ High School -  Germantown Academy).</li>
 <hr>
 <h3><strong>December 18, 2024: AP Module Version 1.0 Release &amp; Open Source</strong></h3>
 <ul>
-<li><strong>AP Module First Release</strong>: The first version of the <strong>AP (Advanced Planning)</strong> module was released on December 18, 2024.
+<li><strong>AP Module First Release</strong>: The first version of the <strong>AP </strong> module was released on December 18, 2024.
 <ul>
 <li><strong>Key Features</strong>: The module included advanced conflict detection, room assignment optimization, and the ability to generate more complex timetable scenarios.</li>
 <li><strong>Open Source</strong>: The module was made open-source under the <strong>MIT License</strong>, marking a key milestone in the project.</li>
