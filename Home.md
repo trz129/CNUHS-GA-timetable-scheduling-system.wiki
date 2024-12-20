@@ -4,7 +4,7 @@
 <h2>📅 2024 Development Timeline</h2>
 <h3><strong>June 2024: Project Initiation</strong></h3>
 <ul>
-<li><strong>Project Kickoff</strong>: The development of the <strong>CNUHS-GA Timetable Scheduling System</strong> officially began in June 2024 with the aim of automating and optimizing the timetable generation process for CNUHS-GA ( Capital Normal University 
+<li><strong>Project Kickoff</strong>: The development of the <strong>CNUHS-GA Timetable Scheduling System</strong> officially began in June 2024 with the aim of automating and optimizing the timetable generation process for CNUHS-GA (Capital Normal University 
 High School -  Germantown Academy).</li>
 <li><strong>Initial Planning</strong>: Scope, features, and requirements for the <strong>CUI version</strong> were defined. The primary focus was on creating a functional command-line interface (CUI) application to generate and manage the school's timetable efficiently.</li>
 </ul>
